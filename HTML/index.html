@@ -1,0 +1,54 @@
+<html>
+
+<head>
+
+
+</head>
+
+<body>
+    <form action="file:///C:/html/my%20own%20work.html" method="post" > 
+        Name:      <input pattern="[A-Za-z]{4,}" required type="text"/> <br/>
+        password:       <input type="text" pattern="[a-zA-z0-9*&]{8,}" name="adeas"  />  <br/>
+        Gender:    <input type="radio" name="gender" value="male"/> male
+        <input type="radio" checked name="gender" value="female"/> female <br/>
+        Technologies:
+               <input type="checkbox"/> html    
+               <input type="checkbox"/> CSS
+               <input type="checkbox"/> JS <br/>
+        City lived in:
+        <Input list="Cities">
+        <datalist id="Cities" >
+             
+           <select name="City">  
+            <option value="MKT" >Makati </option>
+            <option value="PSG" >Pasig </option>
+            <option selected  value="QC" >Quezon </option>
+            <option value="KTY" >Kitty </option>
+          </select> </datalist> <br/>
+          Upload Your Resume:
+          <input type="file" multiple > <br/>
+          Your Email Address:
+          <Input type="email"/> <br/>
+          Your Phone no:
+          <input type="number"pattern="[0-9]{4,}" /> <br/>
+           Your favorite Color:
+           <input type="color"/> <br/>
+           Job Applied Detail:
+           <input type="datetime-local"/> <br/>
+            Please Select your date of Birth:
+            <input type="date"/> <br/>
+            Select your Birth Time:
+            <input type="time"/> <br/>
+          Address: <textarea cols="15" rows="7" >
+
+
+          </textarea>    <br/>
+           <input type="button" value="Click Me"/>
+           <input type="submit" value="Submit Form"/>
+           <input type="reset" value="reset"/>
+
+
+    </form>
+
+</body> 
+<html>
